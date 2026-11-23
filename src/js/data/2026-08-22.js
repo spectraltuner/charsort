@@ -2684,7 +2684,7 @@ dataSet[dataSetVersion].characterData = [
   },
   {
     name: "Celeste Veiga",
-    img: "JtXeIIm.png",
+    img: "oGyxLcu.png",
     opts: {
       series: [ "SK" ],
       girl: true
