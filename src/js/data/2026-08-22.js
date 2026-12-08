@@ -509,6 +509,16 @@ dataSet[dataSetVersion].characterData = [
       sec: true,
       girl: true
     }
+  },
+  {
+    name: "Elishat",
+    img: "xs0DKAz.png",
+    opts: {
+      series: [ "SC" ],
+      agency: [ "ES", "EC" ],
+      sec: true,
+      girl: true
+    }
   },  
   {
     name: "Emileigh Ruck",
