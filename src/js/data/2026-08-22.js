@@ -184,7 +184,7 @@ dataSet[dataSetVersion].characterData = [
   },
   {
     name: "Loki",
-    img: "adTwoPp.png",
+    img: "57ozqlk.png",
     opts: {
       series: [ "SC" ],
       agency: [ "ES", "EC" ],
