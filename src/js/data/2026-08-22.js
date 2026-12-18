@@ -531,6 +531,17 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "Enanti",
+    img: "6S6mShN.png",
+    opts: {
+      series: [ "SC" ],
+      agency: [ "ES", "EC" ],
+      collab: true, 
+      sec: true,
+      boy: true
+    }
+  },  
+  {
     name: "Enkh Khenbishiin",
     img: "pQg4l7O.png",
     opts: {
